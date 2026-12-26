@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F6F1E7">
-<title>궁금증다락방 · 추천 꿀템 모음</title>
-<meta name="description" content="쇼츠에서 소개한 실용 꿀템을 한곳에 모았어요. 베어 스팀 가열 도시락통, 듀플렉스 대용량 가습기, 에어스케이프 하수구트랩.">
+<title>궁금증다락방 · 프로필 링크 모음</title>
+<meta name="description" content="궁금증다락방 쇼츠에서 소개한 실용 꿀템과 사장님 엑셀(리차시트)을 한곳에 모았어요.">
 <link rel="canonical" href="https://richasheet.github.io/darabang-links/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="궁금증다락방">
-<meta property="og:title" content="궁금증다락방 · 추천 꿀템 모음">
-<meta property="og:description" content="쇼츠에서 소개한 실용 꿀템을 한곳에 모았어요.">
+<meta property="og:title" content="궁금증다락방 · 프로필 링크 모음">
+<meta property="og:description" content="쇼츠에서 소개한 실용 꿀템과 사장님 엑셀 자료를 한곳에 모았어요.">
 <meta property="og:url" content="https://richasheet.github.io/darabang-links/">
 <meta property="og:image" content="https://richasheet.github.io/darabang-links/thumb-lunchbox.webp">
 <meta name="twitter:card" content="summary">
@@ -23,6 +23,8 @@
     --muted:#5B6C64;
     --green:#1E5943;
     --green-d:#154330;
+    --slate:#3A4A59;
+    --slate-d:#28343F;
     --line:#E5DECF;
     --amber-bg:#FFF7E3;
     --amber-line:#EFE0B8;
@@ -65,7 +67,7 @@
 
   /* ── disclosure ── */
   .notice{
-    margin:18px 0 16px;
+    margin:18px 0 20px;
     padding:11px 13px;
     background:var(--amber-bg);
     border:1px solid var(--amber-line);
@@ -74,6 +76,19 @@
     color:var(--amber-ink);
     word-break:keep-all;
   }
+
+  /* ── sections ── */
+  .sec{margin:0}
+  .sec + .sec{
+    margin-top:24px;padding-top:22px;
+    border-top:1px solid var(--line);
+  }
+  .sec-title{
+    display:flex;align-items:center;gap:7px;
+    margin:0 0 11px;padding:0 2px;
+    font-size:16px;font-weight:800;line-height:1.3;letter-spacing:-.02em;color:var(--ink);
+  }
+  .sec-title .em{font-size:17px;line-height:1;flex:none}
 
   /* ── product cards ── */
   .cards{display:flex;flex-direction:column;gap:12px}
@@ -127,6 +142,18 @@
   .cta svg{width:18px;height:18px;flex:none}
   .card:hover .cta,.card:active .cta{background:var(--green-d)}
 
+  /* ── sheet card (리차시트 · 슬레이트 톤) ── */
+  .card.sheet{
+    border:1px solid rgba(44,56,67,.14);
+    box-shadow:0 1px 2px rgba(44,56,67,.05),0 12px 26px -16px rgba(44,56,67,.30);
+    -webkit-tap-highlight-color:rgba(58,74,89,.12);
+  }
+  .card.sheet:focus-visible{outline-color:#55697B}
+  .card.sheet .txt{display:block;padding:2px 2px 0}
+  .card.sheet .name{font-size:17.5px;margin-bottom:4px}
+  .card.sheet .cta{background:var(--slate)}
+  .card.sheet:hover .cta,.card.sheet:active .cta{background:var(--slate-d)}
+
   /* ── footer ── */
   .foot{
     margin-top:26px;padding-top:14px;
@@ -158,53 +185,71 @@
 <main class="wrap">
   <header class="hero">
     <h1 class="brand">
-      <span class="kicker"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.6 11.6 12 4l9.4 7.6V20a1 1 0 0 1-1 1h-5.1v-6.3H8.7V21H3.6a1 1 0 0 1-1-1z" fill="currentColor"/></svg>궁금증다락방 · </span><span class="big">추천 꿀템 모음</span>
+      <span class="kicker"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.6 11.6 12 4l9.4 7.6V20a1 1 0 0 1-1 1h-5.1v-6.3H8.7V21H3.6a1 1 0 0 1-1-1z" fill="currentColor"/></svg>궁금증다락방 · </span><span class="big">프로필 링크 모음</span>
     </h1>
-    <p class="lead">쇼츠에서 소개한 실용 꿀템을 한곳에 모았어요.</p>
+    <p class="lead">쇼츠에서 소개한 실용 꿀템과 사장님 엑셀 자료를 한곳에 모았어요.</p>
   </header>
 
   <p class="notice">※ 이 페이지는 네이버 브랜드 커넥트·제휴 활동의 일환으로, 링크를 통한 구매 시 일정 수수료를 제공받을 수 있습니다.</p>
 
-  <section class="cards" aria-label="추천 꿀템">
+  <section class="sec" aria-labelledby="sec-goods">
+    <h2 class="sec-title" id="sec-goods"><span class="em" aria-hidden="true">🛒</span>쇼츠 추천 꿀템</h2>
 
-    <a class="card" href="https://naver.me/F1aKmk3u" target="_blank" rel="noopener noreferrer sponsored" aria-label="베어(Bear) 전기 가열 스팀 도시락통 세트 — 네이버 상품 보기 (새 창)">
-      <span class="card-top">
-        <img class="thumb" src="thumb-lunchbox.webp" width="88" height="88" alt="베어(Bear) 전기 가열 스팀 도시락통 세트" decoding="async">
-        <span class="txt">
-          <span class="badge">NEW · 쇼츠 소개</span>
-          <span class="name" role="heading" aria-level="2">베어(Bear) 전기 가열 스팀 도시락통 세트</span>
-          <span class="desc">100℃ 스팀 · 1440mL 스텐 304 2단 · 전자레인지 불가</span>
+    <div class="cards">
+
+      <a class="card" href="https://naver.me/F1aKmk3u" target="_blank" rel="noopener noreferrer sponsored" aria-label="베어(Bear) 전기 가열 스팀 도시락통 세트 — 네이버 상품 보기 (새 창)">
+        <span class="card-top">
+          <img class="thumb" src="thumb-lunchbox.webp" width="88" height="88" alt="베어(Bear) 전기 가열 스팀 도시락통 세트" decoding="async">
+          <span class="txt">
+            <span class="badge">NEW · 쇼츠 소개</span>
+            <span class="name" role="heading" aria-level="3">베어(Bear) 전기 가열 스팀 도시락통 세트</span>
+            <span class="desc">100℃ 스팀 · 1440mL 스텐 304 2단 · 전자레인지 불가</span>
+          </span>
         </span>
-      </span>
-      <span class="cta">상품 보러 가기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-    </a>
+        <span class="cta">상품 보러 가기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
 
-    <a class="card" href="https://naver.me/5JqhPNT5" target="_blank" rel="noopener noreferrer sponsored" aria-label="듀플렉스 대용량 가습기 DP-G50UH — 네이버 상품 보기 (새 창)">
-      <span class="card-top">
-        <img class="thumb" src="thumb-humidifier.webp" width="88" height="88" alt="듀플렉스 대용량 가습기 (DP-G50UH)" loading="lazy" decoding="async">
-        <span class="txt">
-          <span class="name" role="heading" aria-level="2">듀플렉스 대용량 가습기 <span class="nw">(DP-G50UH)</span></span>
-          <span class="desc">겨울철 건조함 대비 쇼츠 추천템</span>
+      <a class="card" href="https://naver.me/5JqhPNT5" target="_blank" rel="noopener noreferrer sponsored" aria-label="듀플렉스 대용량 가습기 DP-G50UH — 네이버 상품 보기 (새 창)">
+        <span class="card-top">
+          <img class="thumb" src="thumb-humidifier.webp" width="88" height="88" alt="듀플렉스 대용량 가습기 (DP-G50UH)" loading="lazy" decoding="async">
+          <span class="txt">
+            <span class="name" role="heading" aria-level="3">듀플렉스 대용량 가습기 <span class="nw">(DP-G50UH)</span></span>
+            <span class="desc">겨울철 건조함 대비 쇼츠 추천템</span>
+          </span>
         </span>
-      </span>
-      <span class="cta">상품 보러 가기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-    </a>
+        <span class="cta">상품 보러 가기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
 
-    <a class="card" href="https://naver.me/xiLlSgTf" target="_blank" rel="noopener noreferrer sponsored" aria-label="에어스케이프 끝판왕 하수구트랩 — 네이버 상품 보기 (새 창)">
-      <span class="card-top">
-        <img class="thumb" src="thumb-trap.webp" width="88" height="88" alt="에어스케이프 끝판왕 하수구트랩" loading="lazy" decoding="async">
-        <span class="txt">
-          <span class="name" role="heading" aria-level="2">에어스케이프 끝판왕 하수구트랩</span>
-          <span class="desc">화장실·싱크대 하수구 냄새 차단</span>
+      <a class="card" href="https://naver.me/xiLlSgTf" target="_blank" rel="noopener noreferrer sponsored" aria-label="에어스케이프 끝판왕 하수구트랩 — 네이버 상품 보기 (새 창)">
+        <span class="card-top">
+          <img class="thumb" src="thumb-trap.webp" width="88" height="88" alt="에어스케이프 끝판왕 하수구트랩" loading="lazy" decoding="async">
+          <span class="txt">
+            <span class="name" role="heading" aria-level="3">에어스케이프 끝판왕 하수구트랩</span>
+            <span class="desc">화장실·싱크대 하수구 냄새 차단</span>
+          </span>
         </span>
-      </span>
-      <span class="cta">상품 보러 가기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-    </a>
+        <span class="cta">상품 보러 가기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
 
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="sec-sheet">
+    <h2 class="sec-title" id="sec-sheet"><span class="em" aria-hidden="true">📊</span>사장님 엑셀 · 실용 자료</h2>
+
+    <div class="cards">
+      <a class="card sheet" href="https://litt.ly/ghcks1996" target="_blank" rel="noopener noreferrer" aria-label="리차시트 · 사장님 엑셀 시트 — 리틀리에서 보기 (새 창)">
+        <span class="txt">
+          <span class="name" role="heading" aria-level="3">리차시트 · 사장님 엑셀 시트</span>
+          <span class="desc">별점 1점 리뷰 · 배달앱 적자메뉴 쇼츠에서 소개한 자료</span>
+        </span>
+        <span class="cta">리차시트 보러 가기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </div>
   </section>
 
   <footer class="foot">
-    <a class="blog" href="https://blog.naver.com/ghcks1996" target="_blank" rel="noopener noreferrer">호차니의 사소한 발견들 (블로그)</a>
+    <a class="blog" href="https://blog.naver.com/ghcks1996" target="_blank" rel="noopener noreferrer">호차니의 사소한 발견들 (네이버 블로그)</a>
     <p class="copy">© 궁금증다락방</p>
   </footer>
 </main>
