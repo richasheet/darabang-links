@@ -25,6 +25,9 @@
     --green-d:#154330;
     --slate:#3A4A59;
     --slate-d:#28343F;
+    --gold:#D9B25F;
+    --gold-l:#F0D389;
+    --gold-ink:#2A0C17;
     --line:#E5DECF;
     --amber-bg:#FFF7E3;
     --amber-line:#EFE0B8;
@@ -154,6 +157,33 @@
   .card.sheet .cta{background:var(--slate)}
   .card.sheet:hover .cta,.card.sheet:active .cta{background:var(--slate-d)}
 
+  /* ── crack card (크랙 AI 스토리 · 다크 버건디/골드 톤) ── */
+  .card.crack{
+    border:1px solid rgba(217,178,95,.42);
+    background:linear-gradient(140deg,#2B0A16 0%,#45101F 55%,#5A1730 100%);
+    box-shadow:0 1px 2px rgba(43,10,22,.22),0 14px 28px -14px rgba(75,18,38,.55);
+    -webkit-tap-highlight-color:rgba(217,178,95,.16);
+  }
+  .card.crack:focus-visible{outline-color:var(--gold)}
+  .card.crack .thumb{
+    border:1px solid rgba(217,178,95,.50);
+    background:#1C0711;
+  }
+  .card.crack .badge{
+    background:linear-gradient(180deg,var(--gold-l),var(--gold));
+    color:var(--gold-ink);letter-spacing:.02em;
+  }
+  .card.crack .name{color:#FFF4E0}
+  .card.crack .desc{color:#E9CBD3}
+  .card.crack .cta{
+    background:linear-gradient(180deg,#F0D389 0%,#D4A94C 100%);
+    color:var(--gold-ink);
+  }
+  .card.crack:hover .cta,.card.crack:active .cta{background:linear-gradient(180deg,#F8E4AC 0%,#DEB458 100%)}
+  @media (max-width:359px){
+    .card.crack .badge{font-size:10.5px;padding:3px 7px;letter-spacing:0}
+  }
+
   /* ── footer ── */
   .foot{
     margin-top:26px;padding-top:14px;
@@ -244,6 +274,24 @@
           <span class="desc">별점 1점 리뷰 · 배달앱 적자메뉴 쇼츠에서 소개한 자료</span>
         </span>
         <span class="cta">리차시트 보러 가기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="sec-crack">
+    <h2 class="sec-title" id="sec-crack"><span class="em" aria-hidden="true">🎮</span>크랙 AI 스토리</h2>
+
+    <div class="cards">
+      <a class="card crack" href="https://share.crack.wrtn.ai/6lao0dm" target="_blank" rel="noopener noreferrer" aria-label="폭주 직전 S급 센티넬 넷이 내게만 매달린다 — ZERO PULSE, 크랙에서 무료로 플레이 (새 창)">
+        <span class="card-top">
+          <img class="thumb" src="thumb-zeropulse.webp" width="88" height="88" alt="ZERO PULSE — 폭주 직전 S급 센티넬 넷이 내게만 매달린다 커버" loading="lazy" decoding="async">
+          <span class="txt">
+            <span class="badge">ZERO PULSE · 무료 플레이</span>
+            <span class="name" role="heading" aria-level="3">폭주 직전 S급 센티넬 넷이 내게만 매달린다</span>
+            <span class="desc">가이드버스 SF · 4인 역하렘 스토리</span>
+          </span>
+        </span>
+        <span class="cta">무료로 플레이하기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
     </div>
   </section>
