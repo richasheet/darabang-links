@@ -208,6 +208,52 @@
     .card.crack .badge{font-size:10.5px;padding:3px 7px;letter-spacing:0}
   }
 
+  /* ── lunatalk card (루나톡 AI 캐릭터 · 다크 플럼/샴페인 골드 톤) ── */
+  .card.luna{
+    border:1px solid rgba(228,206,150,.46);
+    background:linear-gradient(140deg,#1B1128 0%,#2C1A44 55%,#40265E 100%);
+    box-shadow:0 1px 2px rgba(18,10,32,.26),0 14px 28px -14px rgba(40,22,70,.62);
+    -webkit-tap-highlight-color:rgba(228,206,150,.16);
+  }
+  .card.luna:focus-visible{outline-color:#E4CE96}
+  .card.luna .thumb{
+    border:1px solid rgba(228,206,150,.55);
+    background:#150C22;
+  }
+  .card.luna .badge{
+    background:linear-gradient(180deg,#F8EAC6 0%,#D6B46E 100%);
+    color:#1E1735;letter-spacing:.02em;
+  }
+  .card.luna .name{color:#FBF2DC}
+  .card.luna .desc{color:#D3C7E8}
+  .card.luna .cta{
+    background:linear-gradient(180deg,#F7E8BF 0%,#D2AE64 100%);
+    color:#1E1735;
+  }
+  .card.luna:hover .cta,.card.luna:active .cta{background:linear-gradient(180deg,#FCEFCB 0%,#DDBB73 100%)}
+
+  /* ── lunatalk R-19 card (성인 인증 전용 · 로즈/샴페인 골드 강조) ── */
+  .card.luna.r19{
+    border:1px solid rgba(240,140,140,.58);
+    background:linear-gradient(140deg,#230E1C 0%,#37132A 55%,#4C1A36 100%);
+    box-shadow:0 1px 2px rgba(30,8,20,.30),0 14px 28px -14px rgba(80,24,50,.62);
+    -webkit-tap-highlight-color:rgba(240,140,140,.18);
+  }
+  .card.luna.r19:focus-visible{outline-color:#F08C8C}
+  .card.luna.r19 .thumb{border-color:rgba(240,140,140,.58);background:#180812}
+  .card.luna .badge.r19{
+    background:linear-gradient(180deg,#FF9C9C 0%,#DE4A63 100%);
+    color:#FFFFFF;letter-spacing:.01em;
+  }
+  .card.luna .adult-note{
+    display:block;margin:9px 2px 0;
+    font-size:12px;line-height:1.45;letter-spacing:-.01em;color:#F3B8BE;
+    word-break:keep-all;
+  }
+  @media (max-width:359px){
+    .card.luna .badge{font-size:10.5px;padding:3px 7px;letter-spacing:0}
+  }
+
   /* ── footer ── */
   .foot{
     margin-top:26px;padding-top:14px;
@@ -328,6 +374,61 @@
           </span>
         </span>
         <span class="cta">무료로 플레이하기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="sec-lunatalk">
+    <h2 class="sec-title" id="sec-lunatalk"><span class="em" aria-hidden="true">🌙</span>루나톡 AI 캐릭터</h2>
+
+    <div class="cards">
+      <a class="card luna" href="https://lunatalk.chat/character/detail/76890" target="_blank" rel="noopener noreferrer" aria-label="마지막 마법소녀가 나를 골랐다 — 루나톡 AI 캐릭터, 전연령 (새 창)">
+        <span class="card-top">
+          <img class="thumb" src="thumb-luna-magical.webp" width="88" height="88" alt="마지막 마법소녀가 나를 골랐다 — 루나톡 AI 캐릭터 커버" loading="lazy" decoding="async">
+          <span class="txt">
+            <span class="badge">현대판타지 · 전연령</span>
+            <span class="name" role="heading" aria-level="3">마지막 마법소녀가 나를 골랐다</span>
+            <span class="desc">마법이 사라진 도시, 남은 마법소녀는 단 한 명 — 옥상에서 그녀가 나를 골랐다</span>
+          </span>
+        </span>
+        <span class="cta">캐릭터 보러 가기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+
+      <a class="card luna" href="https://lunatalk.chat/character/detail/76892" target="_blank" rel="noopener noreferrer" aria-label="멸망한 왕국의 기사가 내게 왕관을 맡겼다 — 루나톡 AI 캐릭터, 전연령 (새 창)">
+        <span class="card-top">
+          <img class="thumb" src="thumb-luna-knight.webp" width="88" height="88" alt="멸망한 왕국의 기사가 내게 왕관을 맡겼다 — 루나톡 AI 캐릭터 커버" loading="lazy" decoding="async">
+          <span class="txt">
+            <span class="badge">판타지 · 전연령</span>
+            <span class="name" role="heading" aria-level="3">멸망한 왕국의 기사가 내게 왕관을 맡겼다</span>
+            <span class="desc">십 년째 주인 없는 빈 왕좌, 계승식까지 7일 — 세 갈래 길을 고르는 선택지 스토리</span>
+          </span>
+        </span>
+        <span class="cta">캐릭터 보러 가기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+
+      <a class="card luna" href="https://lunatalk.chat/character/detail/76905" target="_blank" rel="noopener noreferrer" aria-label="눈 오는 밤, 꼴찌반의 유일한 S급이 되었다 — 루나톡 AI 캐릭터, 전연령, 2026 크리스마스 (새 창)">
+        <span class="card-top">
+          <img class="thumb" src="thumb-luna-snow.webp" width="88" height="88" alt="눈 오는 밤, 꼴찌반의 유일한 S급이 되었다 — 루나톡 AI 캐릭터 커버" loading="lazy" decoding="async">
+          <span class="txt">
+            <span class="badge">#2026크리스마스 · 전연령</span>
+            <span class="name" role="heading" aria-level="3">눈 오는 밤, 꼴찌반의 유일한 S급이 되었다</span>
+            <span class="desc">성수 헌터 아카데미 F반, 폭설로 고립된 7일 — 꼴찌반에 숨은 유일한 S급</span>
+          </span>
+        </span>
+        <span class="cta">캐릭터 보러 가기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+
+      <a class="card luna r19" href="https://lunatalk.chat/character/detail/76913" target="_blank" rel="noopener noreferrer" aria-label="자정의 계약서 — 퇴근 후에만 다정한 팀장 — 루나톡 AI 캐릭터, R-19 성인 인증 전용 (새 창)">
+        <span class="card-top">
+          <img class="thumb" src="thumb-luna-midnight.webp" width="88" height="88" alt="자정의 계약서 — 퇴근 후에만 다정한 팀장 — 루나톡 AI 캐릭터 커버 (R-19)" loading="lazy" decoding="async">
+          <span class="txt">
+            <span class="badge r19">R-19 · 성인 인증 전용</span>
+            <span class="name" role="heading" aria-level="3">자정의 계약서 — 퇴근 후에만 다정한 팀장</span>
+            <span class="desc">자정이 지나면 팀장 강서윤이 계약서를 내민다 — 낮에는 차가운 상사, 밤에는 위험한 연인</span>
+          </span>
+        </span>
+        <span class="cta">성인 인증 후 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="adult-note">🔞 성인 인증을 마친 로그인 회원만 열람할 수 있어요.</span>
       </a>
     </div>
   </section>
