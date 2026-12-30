@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F6F1E7">
 <title>궁금증다락방 · 프로필 링크 모음</title>
-<meta name="description" content="궁금증다락방 쇼츠에서 소개한 실용 꿀템과 사장님 엑셀(리차시트)을 한곳에 모았어요.">
+<meta name="description" content="궁금증다락방 쇼츠에서 소개한 실용 꿀템을 모았어요. 사장님 엑셀 자료와 AI 캐릭터·스토리는 용도별 페이지에서 볼 수 있어요.">
 <link rel="canonical" href="https://richasheet.github.io/darabang-links/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="궁금증다락방">
 <meta property="og:title" content="궁금증다락방 · 프로필 링크 모음">
-<meta property="og:description" content="쇼츠에서 소개한 실용 꿀템과 사장님 엑셀 자료를 한곳에 모았어요.">
+<meta property="og:description" content="쇼츠에서 소개한 실용 꿀템을 모았어요. 사장님 엑셀 자료와 AI 캐릭터·스토리는 용도별 페이지에서 볼 수 있어요.">
 <meta property="og:url" content="https://richasheet.github.io/darabang-links/">
 <meta property="og:image" content="https://richasheet.github.io/darabang-links/thumb-lunchbox.webp">
 <meta name="twitter:card" content="summary">
@@ -254,6 +254,22 @@
     .card.luna .badge{font-size:10.5px;padding:3px 7px;letter-spacing:0}
   }
 
+  /* ── portal card (용도별 페이지 이동) ── */
+  .card.portal{
+    background:#FFFFFF;
+    border:1px solid rgba(27,36,32,.12);
+    box-shadow:0 1px 2px rgba(27,36,32,.04),0 12px 26px -18px rgba(27,36,32,.30);
+    -webkit-tap-highlight-color:rgba(27,36,32,.10);
+  }
+  .card.portal .ptag{
+    display:inline-block;margin:0 0 7px;
+    font-size:11px;font-weight:700;letter-spacing:.1em;line-height:1.4;color:var(--green);
+  }
+  .card.portal .name{font-size:18px;margin-bottom:4px}
+  .card.portal .cta{background:var(--ink)}
+  .card.portal:hover .cta,.card.portal:active .cta{background:#0F1714}
+  .card.portal:hover,.card.portal:active{border-color:rgba(27,36,32,.26)}
+
   /* ── footer ── */
   .foot{
     margin-top:26px;padding-top:14px;
@@ -287,7 +303,7 @@
     <h1 class="brand">
       <span class="kicker"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.6 11.6 12 4l9.4 7.6V20a1 1 0 0 1-1 1h-5.1v-6.3H8.7V21H3.6a1 1 0 0 1-1-1z" fill="currentColor"/></svg>궁금증다락방 · </span><span class="big">프로필 링크 모음</span>
     </h1>
-    <p class="lead">쇼츠에서 소개한 실용 꿀템과 사장님 엑셀 자료를 한곳에 모았어요.</p>
+    <p class="lead">쇼츠에서 소개한 실용 꿀템을 모았어요. 사장님 엑셀 자료와 AI 캐릭터·스토리는 아래 페이지에서 따로 볼 수 있어요.</p>
   </header>
 
   <p class="notice">※ 이 페이지는 네이버 브랜드 커넥트·제휴 활동의 일환으로, 링크를 통한 구매 시 일정 수수료를 제공받을 수 있습니다.</p>
@@ -334,104 +350,31 @@
     </div>
   </section>
 
-  <section class="sec" aria-labelledby="sec-sheet">
-    <h2 class="sec-title" id="sec-sheet"><span class="em" aria-hidden="true">📊</span>사장님 엑셀 · 실용 자료</h2>
+
+  <section class="sec" aria-labelledby="sec-portal">
+    <h2 class="sec-title" id="sec-portal"><span class="em" aria-hidden="true">🗂️</span>용도별로 모아보기</h2>
 
     <div class="cards">
-      <a class="card sheet" href="https://litt.ly/ghcks1996" target="_blank" rel="noopener noreferrer" aria-label="리차시트 · 사장님 엑셀 시트 — 리틀리에서 보기 (새 창)">
+      <a class="card portal" href="./sheet/" aria-label="실용 · 비즈니스 자료 — 사장님 엑셀, 크몽, 검로드, 블로그 (이동)">
         <span class="txt">
-          <span class="name" role="heading" aria-level="3">리차시트 · 사장님 엑셀 시트</span>
-          <span class="desc">별점 1점 리뷰 · 배달앱 적자메뉴 쇼츠에서 소개한 자료</span>
+          <span class="ptag">실용 · 비즈니스</span>
+          <span class="name" role="heading" aria-level="3">사장님 엑셀 · 실용 자료</span>
+          <span class="desc">리차시트, 크몽 엑셀 템플릿, 검로드, 블로그</span>
         </span>
-        <span class="cta">리차시트 보러 가기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="cta">실용 자료 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+
+      <a class="card portal" href="./chat/" aria-label="AI 캐릭터 · 스토리 — 크랙, 루나톡, 버블챗 (이동)">
+        <span class="txt">
+          <span class="ptag">AI 캐릭터 · 스토리</span>
+          <span class="name" role="heading" aria-level="3">AI 캐릭터와 인터랙티브 스토리</span>
+          <span class="desc">크랙 · 루나톡 · 버블챗 작품 모음</span>
+        </span>
+        <span class="cta">AI 스토리 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
     </div>
   </section>
 
-  <section class="sec" aria-labelledby="sec-crack">
-    <h2 class="sec-title" id="sec-crack"><span class="em" aria-hidden="true">🎮</span>크랙 AI 스토리</h2>
-
-    <div class="cards">
-      <a class="card crack" href="https://crack.wrtn.ai/detail/6b2fc1e379e2e3e098b25720" target="_blank" rel="noopener noreferrer" aria-label="폭주 직전 S급 센티넬 넷이 내게만 매달린다 — ZERO PULSE, 크랙에서 무료로 플레이 (새 창)">
-        <span class="card-top">
-          <img class="thumb" src="thumb-zeropulse.webp" width="88" height="88" alt="ZERO PULSE — 폭주 직전 S급 센티넬 넷이 내게만 매달린다 커버" loading="lazy" decoding="async">
-          <span class="txt">
-            <span class="badge">ZERO PULSE · 무료 플레이</span>
-            <span class="name" role="heading" aria-level="3">폭주 직전 S급 센티넬 넷이 내게만 매달린다</span>
-            <span class="desc">가이드버스 SF · 4인 역하렘 스토리</span>
-          </span>
-        </span>
-        <span class="cta">무료로 플레이하기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-
-      <a class="card crack rofan" href="https://crack.wrtn.ai/detail/6b2b9c2eefeca5f55f3f067d" target="_blank" rel="noopener noreferrer" aria-label="회귀한 대공이 이번엔 내게 집착한다 — 크랙 로판 스토리, 무료로 플레이 (새 창)">
-        <span class="card-top">
-          <img class="thumb" src="thumb-crack7.webp" width="88" height="88" alt="회귀한 대공이 이번엔 내게 집착한다 — 크랙 로판 스토리 커버" loading="lazy" decoding="async">
-          <span class="txt">
-            <span class="badge">회귀 로판 · 무료 플레이</span>
-            <span class="name" role="heading" aria-level="3">회귀한 대공이 이번엔 내게 집착한다</span>
-            <span class="desc">허니문 첫날, 나를 죽인 남편이 회귀했다</span>
-          </span>
-        </span>
-        <span class="cta">무료로 플레이하기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-    </div>
-  </section>
-
-  <section class="sec" aria-labelledby="sec-lunatalk">
-    <h2 class="sec-title" id="sec-lunatalk"><span class="em" aria-hidden="true">🌙</span>루나톡 AI 캐릭터</h2>
-
-    <div class="cards">
-      <a class="card luna" href="https://lunatalk.chat/character/detail/76890" target="_blank" rel="noopener noreferrer" aria-label="마지막 마법소녀가 나를 골랐다 — 루나톡 AI 캐릭터, 전연령 (새 창)">
-        <span class="card-top">
-          <img class="thumb" src="thumb-luna-magical.webp" width="88" height="88" alt="마지막 마법소녀가 나를 골랐다 — 루나톡 AI 캐릭터 커버" loading="lazy" decoding="async">
-          <span class="txt">
-            <span class="badge">현대판타지 · 전연령</span>
-            <span class="name" role="heading" aria-level="3">마지막 마법소녀가 나를 골랐다</span>
-            <span class="desc">마법이 사라진 도시, 남은 마법소녀는 단 한 명 — 옥상에서 그녀가 나를 골랐다</span>
-          </span>
-        </span>
-        <span class="cta">캐릭터 보러 가기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-
-      <a class="card luna" href="https://lunatalk.chat/character/detail/76892" target="_blank" rel="noopener noreferrer" aria-label="멸망한 왕국의 기사가 내게 왕관을 맡겼다 — 루나톡 AI 캐릭터, 전연령 (새 창)">
-        <span class="card-top">
-          <img class="thumb" src="thumb-luna-knight.webp" width="88" height="88" alt="멸망한 왕국의 기사가 내게 왕관을 맡겼다 — 루나톡 AI 캐릭터 커버" loading="lazy" decoding="async">
-          <span class="txt">
-            <span class="badge">판타지 · 전연령</span>
-            <span class="name" role="heading" aria-level="3">멸망한 왕국의 기사가 내게 왕관을 맡겼다</span>
-            <span class="desc">십 년째 주인 없는 빈 왕좌, 계승식까지 7일 — 세 갈래 길을 고르는 선택지 스토리</span>
-          </span>
-        </span>
-        <span class="cta">캐릭터 보러 가기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-
-      <a class="card luna" href="https://lunatalk.chat/character/detail/76905" target="_blank" rel="noopener noreferrer" aria-label="눈 오는 밤, 꼴찌반의 유일한 S급이 되었다 — 루나톡 AI 캐릭터, 전연령, 2026 크리스마스 (새 창)">
-        <span class="card-top">
-          <img class="thumb" src="thumb-luna-snow.webp" width="88" height="88" alt="눈 오는 밤, 꼴찌반의 유일한 S급이 되었다 — 루나톡 AI 캐릭터 커버" loading="lazy" decoding="async">
-          <span class="txt">
-            <span class="badge">#2026크리스마스 · 전연령</span>
-            <span class="name" role="heading" aria-level="3">눈 오는 밤, 꼴찌반의 유일한 S급이 되었다</span>
-            <span class="desc">성수 헌터 아카데미 F반, 폭설로 고립된 7일 — 꼴찌반에 숨은 유일한 S급</span>
-          </span>
-        </span>
-        <span class="cta">캐릭터 보러 가기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-
-      <a class="card luna r19" href="https://lunatalk.chat/character/detail/76913" target="_blank" rel="noopener noreferrer" aria-label="자정의 계약서 — 퇴근 후에만 다정한 팀장 — 루나톡 AI 캐릭터, R-19 성인 인증 전용 (새 창)">
-        <span class="card-top">
-          <img class="thumb" src="thumb-luna-midnight.webp" width="88" height="88" alt="자정의 계약서 — 퇴근 후에만 다정한 팀장 — 루나톡 AI 캐릭터 커버 (R-19)" loading="lazy" decoding="async">
-          <span class="txt">
-            <span class="badge r19">R-19 · 성인 인증 전용</span>
-            <span class="name" role="heading" aria-level="3">자정의 계약서 — 퇴근 후에만 다정한 팀장</span>
-            <span class="desc">자정이 지나면 팀장 강서윤이 계약서를 내민다 — 낮에는 차가운 상사, 밤에는 위험한 연인</span>
-          </span>
-        </span>
-        <span class="cta">성인 인증 후 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <span class="adult-note">🔞 성인 인증을 마친 로그인 회원만 열람할 수 있어요.</span>
-      </a>
-    </div>
-  </section>
 
   <footer class="foot">
     <a class="blog" href="https://blog.naver.com/ghcks1996" target="_blank" rel="noopener noreferrer">호차니의 사소한 발견들 (네이버 블로그)</a>
