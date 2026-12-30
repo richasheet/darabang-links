@@ -1,1 +1,316 @@
-placeholder
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E0D12">
+<title>리차스튜디오 · AI 캐릭터 스토리</title>
+<meta name="description" content="직접 고르고 대화하며 이야기를 이어가는 AI 캐릭터와 인터랙티브 스토리 모음 — 크랙, 루나톡, 버블챗.">
+<link rel="canonical" href="https://richasheet.github.io/darabang-links/chat/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="리차스튜디오">
+<meta property="og:title" content="리차스튜디오 · AI 캐릭터 스토리">
+<meta property="og:description" content="직접 고르고 대화하며 이야기를 이어가는 AI 캐릭터와 인터랙티브 스토리 모음.">
+<meta property="og:url" content="https://richasheet.github.io/darabang-links/chat/">
+<meta property="og:image" content="https://richasheet.github.io/darabang-links/thumb-zeropulse.webp">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314121A'/%3E%3Cpath d='M32 12c1.6 9.6 5.4 13.4 15 15-9.6 1.6-13.4 5.4-15 15-1.6-9.6-5.4-13.4-15-15 9.6-1.6 13.4-5.4 15-15z' fill='%23D9BE86'/%3E%3Ccircle cx='46' cy='46' r='3.2' fill='%23D9BE86'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#0E0D12;
+    --card:#17161E;
+    --ink:#F4EFE4;
+    --muted:#ABA498;
+    --faint:#7E786D;
+    --gold:#D9BE86;
+    --gold-hi:#EAD4A5;
+    --hair:rgba(217,190,134,.20);
+    --rose:#E3A5A5;
+    --rose-hair:rgba(227,165,165,.34);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  body{
+    margin:0;
+    background:linear-gradient(180deg,#16141D 0,#0E0D12 280px) no-repeat,var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic","Segoe UI",Roboto,sans-serif;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  .wrap{
+    max-width:480px;
+    margin:0 auto;
+    padding:32px 18px calc(28px + env(safe-area-inset-bottom));
+  }
+
+  /* ── hero ── */
+  .hero{padding:2px 2px 0}
+  .kicker{
+    margin:0;font-size:11px;font-weight:700;
+    letter-spacing:.2em;line-height:1.4;color:var(--gold);
+  }
+  .hero h1{
+    margin:8px 0 0;
+    font-size:29px;font-weight:800;line-height:1.18;letter-spacing:-.03em;color:var(--ink);
+    word-break:keep-all;
+  }
+  .lead{
+    margin:11px 0 0;
+    font-size:14.5px;line-height:1.6;letter-spacing:-.01em;color:var(--muted);
+    word-break:keep-all;
+  }
+  .rule{
+    height:1px;margin:22px 2px 0;
+    background:linear-gradient(90deg,rgba(217,190,134,.42),rgba(217,190,134,0));
+  }
+
+  /* ── sections ── */
+  .sec{margin:0}
+  .sec:first-of-type{margin-top:22px}
+  .sec + .sec{
+    margin-top:26px;padding-top:22px;
+    border-top:1px solid var(--hair);
+  }
+  .sec-head{display:flex;align-items:baseline;gap:9px;margin:0 0 12px;padding:0 2px}
+  .sec-en{
+    font-size:10.5px;font-weight:700;letter-spacing:.18em;color:var(--gold);
+  }
+  .sec-title{
+    margin:0;font-size:15.5px;font-weight:800;line-height:1.3;letter-spacing:-.01em;color:var(--ink);
+  }
+  .sec-sub{
+    margin:-6px 2px 12px;
+    font-size:12px;line-height:1.5;letter-spacing:-.01em;color:var(--faint);
+    word-break:keep-all;
+  }
+
+  /* ── cards ── */
+  .cards{display:flex;flex-direction:column;gap:12px}
+  .card{
+    display:block;text-decoration:none;color:inherit;
+    background:var(--card);
+    border:1px solid var(--hair);
+    border-radius:20px;
+    padding:14px 14px 13px;
+    box-shadow:0 1px 2px rgba(0,0,0,.22),0 18px 30px -22px rgba(0,0,0,.7);
+    transition:transform .14s ease,border-color .14s ease;
+    -webkit-tap-highlight-color:rgba(217,190,134,.14);
+  }
+  .card:active{transform:scale(.986)}
+  .card:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  a.card:hover{border-color:rgba(217,190,134,.42)}
+  .top{
+    display:grid;grid-template-columns:88px 1fr;gap:14px;align-items:center;
+  }
+  .thumb{
+    display:block;width:88px;height:88px;object-fit:cover;
+    border-radius:14px;background:#221F2A;
+    border:1px solid rgba(217,190,134,.22);
+  }
+  .txt{display:block;min-width:0}
+  .tag{
+    display:block;margin:0 0 5px;
+    font-size:11px;font-weight:700;line-height:1.4;letter-spacing:.06em;color:var(--gold);
+  }
+  .name{
+    display:block;margin:0;
+    font-size:16.5px;font-weight:800;line-height:1.34;letter-spacing:-.02em;color:var(--ink);
+    word-break:keep-all;
+  }
+  .desc{
+    display:block;margin:5px 0 0;
+    font-size:12.5px;line-height:1.5;letter-spacing:-.01em;color:var(--muted);
+    word-break:keep-all;
+  }
+  .cta{
+    margin-top:13px;
+    min-height:50px;
+    border-radius:14px;
+    background:var(--gold);color:#17141C;
+    display:flex;align-items:center;justify-content:center;gap:5px;
+    font-size:15px;font-weight:800;letter-spacing:-.01em;
+    transition:background .14s ease;
+  }
+  .cta svg{width:17px;height:17px;flex:none}
+  a.card:hover .cta,a.card:active .cta{background:var(--gold-hi)}
+
+  /* ── adult card (R-19 · 두 플랫폼) ── */
+  .card.adult{border-color:var(--rose-hair)}
+  .card.adult .tag{color:var(--rose)}
+  .card.adult .thumb{border-color:rgba(227,165,165,.34)}
+  .ctas{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:13px}
+  .ctas .cta{
+    margin-top:0;min-height:50px;font-size:14px;padding:0 4px;
+    white-space:nowrap;
+  }
+  .ctas .cta.alt{
+    background:transparent;color:var(--gold);
+    border:1px solid rgba(217,190,134,.55);
+  }
+  .ctas .cta.alt:hover,.ctas .cta.alt:active{background:rgba(217,190,134,.10)}
+  .ctas .cta:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  .adult-note{
+    display:block;margin:10px 2px 0;
+    font-size:11.5px;line-height:1.5;letter-spacing:-.01em;color:#D89A9A;
+    word-break:keep-all;
+  }
+
+  /* ── footer ── */
+  .foot{
+    margin-top:28px;padding-top:14px;
+    border-top:1px solid var(--hair);
+    text-align:center;
+  }
+  .copy{margin:0;font-size:11.5px;letter-spacing:.04em;color:#6D685F}
+
+  @media (max-width:359px){
+    .hero h1{font-size:26px}
+    .name{font-size:15.5px}
+    .desc{font-size:12px}
+    .ctas .cta{font-size:13px}
+    .thumb{width:80px;height:80px}
+    .top{grid-template-columns:80px 1fr;gap:12px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .card,.cta{transition:none}
+    .card:active{transform:none}
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <p class="kicker">RICHA STUDIO</p>
+    <h1>AI 캐릭터 · 스토리 모음</h1>
+    <p class="lead">직접 고르고 대화하며 이야기를 이어가는 AI 캐릭터와 인터랙티브 스토리예요.</p>
+  </header>
+  <div class="rule" aria-hidden="true"></div>
+
+  <section class="sec" aria-labelledby="sec-crack">
+    <div class="sec-head">
+      <span class="sec-en" aria-hidden="true">CRACK</span>
+      <h2 class="sec-title" id="sec-crack">크랙 · AI 스토리</h2>
+    </div>
+
+    <div class="cards">
+      <a class="card" href="https://crack.wrtn.ai/detail/6b2fc1e379e2e3e098b25720" target="_blank" rel="noopener noreferrer" aria-label="폭주 직전 S급 센티넬 넷이 내게만 매달린다 — 크랙에서 무료로 플레이 (새 창)">
+        <span class="top">
+          <img class="thumb" src="../thumb-zeropulse.webp" width="88" height="88" alt="폭주 직전 S급 센티넬 넷이 내게만 매달린다 커버" loading="lazy" decoding="async">
+          <span class="txt">
+            <span class="tag">크랙 · SF 가이드버스</span>
+            <span class="name" role="heading" aria-level="3">폭주 직전 S급 센티넬 넷이 내게만 매달린다</span>
+            <span class="desc">ZERO PULSE — 가이드버스 SF · 4인 역하렘 스토리</span>
+          </span>
+        </span>
+        <span class="cta">크랙에서 플레이하기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+
+      <a class="card" href="https://crack.wrtn.ai/detail/6b2b9c2eefeca5f55f3f067d" target="_blank" rel="noopener noreferrer" aria-label="회귀한 대공이 이번엔 내게 집착한다 — 크랙에서 무료로 플레이 (새 창)">
+        <span class="top">
+          <img class="thumb" src="../thumb-crack7.webp" width="88" height="88" alt="회귀한 대공이 이번엔 내게 집착한다 커버" loading="lazy" decoding="async">
+          <span class="txt">
+            <span class="tag">크랙 · 회귀 로판</span>
+            <span class="name" role="heading" aria-level="3">회귀한 대공이 이번엔 내게 집착한다</span>
+            <span class="desc">허니문 첫날, 나를 죽인 남편이 회귀했다</span>
+          </span>
+        </span>
+        <span class="cta">크랙에서 플레이하기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="sec-luna">
+    <div class="sec-head">
+      <span class="sec-en" aria-hidden="true">LUNATALK</span>
+      <h2 class="sec-title" id="sec-luna">루나톡 · AI 캐릭터</h2>
+    </div>
+
+    <div class="cards">
+      <a class="card" href="https://lunatalk.chat/character/detail/76890" target="_blank" rel="noopener noreferrer" aria-label="마지막 마법소녀가 나를 골랐다 — 루나톡 AI 캐릭터 (새 창)">
+        <span class="top">
+          <img class="thumb" src="../thumb-luna-magical.webp" width="88" height="88" alt="마지막 마법소녀가 나를 골랐다 커버" loading="lazy" decoding="async">
+          <span class="txt">
+            <span class="tag">루나톡 · 현대판타지</span>
+            <span class="name" role="heading" aria-level="3">마지막 마법소녀가 나를 골랐다</span>
+            <span class="desc">마법이 사라진 도시, 남은 마법소녀는 단 한 명 — 옥상에서 그녀가 나를 골랐다</span>
+          </span>
+        </span>
+        <span class="cta">루나톡에서 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+
+      <a class="card" href="https://lunatalk.chat/character/detail/76892" target="_blank" rel="noopener noreferrer" aria-label="멸망한 왕국의 기사가 내게 왕관을 맡겼다 — 루나톡 AI 캐릭터 (새 창)">
+        <span class="top">
+          <img class="thumb" src="../thumb-luna-knight.webp" width="88" height="88" alt="멸망한 왕국의 기사가 내게 왕관을 맡겼다 커버" loading="lazy" decoding="async">
+          <span class="txt">
+            <span class="tag">루나톡 · 판타지</span>
+            <span class="name" role="heading" aria-level="3">멸망한 왕국의 기사가 내게 왕관을 맡겼다</span>
+            <span class="desc">십 년째 주인 없는 빈 왕좌, 계승식까지 7일 — 세 갈래 길을 고르는 선택지 스토리</span>
+          </span>
+        </span>
+        <span class="cta">루나톡에서 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+
+      <a class="card" href="https://lunatalk.chat/character/detail/76905" target="_blank" rel="noopener noreferrer" aria-label="눈 오는 밤, 꼴찌반의 유일한 S급이 되었다 — 루나톡 AI 캐릭터 (새 창)">
+        <span class="top">
+          <img class="thumb" src="../thumb-luna-snow.webp" width="88" height="88" alt="눈 오는 밤, 꼴찌반의 유일한 S급이 되었다 커버" loading="lazy" decoding="async">
+          <span class="txt">
+            <span class="tag">루나톡 · 현대판타지 아카데미</span>
+            <span class="name" role="heading" aria-level="3">눈 오는 밤, 꼴찌반의 유일한 S급이 되었다</span>
+            <span class="desc">성수 헌터 아카데미 F반, 폭설로 고립된 7일 — 꼴찌반에 숨은 유일한 S급</span>
+          </span>
+        </span>
+        <span class="cta">루나톡에서 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="sec-r19">
+    <div class="sec-head">
+      <span class="sec-en" aria-hidden="true">19+</span>
+      <h2 class="sec-title" id="sec-r19">성인 전용 · R-19</h2>
+    </div>
+    <p class="sec-sub">두 작품 모두 루나톡과 버블챗에서 볼 수 있어요.</p>
+
+    <div class="cards">
+      <div class="card adult">
+        <span class="top">
+          <img class="thumb" src="../thumb-luna-neighbor.webp" width="88" height="88" alt="밤마다 나를 묶어두는 옆집 집착 누나 커버" loading="lazy" decoding="async">
+          <span class="txt">
+            <span class="tag">R-19 · 성인 인증 필요</span>
+            <span class="name" role="heading" aria-level="3">밤마다 나를 묶어두는 옆집 집착 누나</span>
+            <span class="desc">“밤 열한 시, 문 열어. 안 열면 내가 열쇠 가져올 거야.” 옆집 402호 문수아가 매일 밤 찾아온다</span>
+          </span>
+        </span>
+        <span class="ctas">
+          <a class="cta" href="https://lunatalk.chat/character/detail/76990" target="_blank" rel="noopener noreferrer" aria-label="밤마다 나를 묶어두는 옆집 집착 누나 — 루나톡에서 보기 (새 창)">루나톡에서 보기</a>
+          <a class="cta alt" href="https://bubblechat.ai/chat/characters/70426" target="_blank" rel="noopener noreferrer" aria-label="밤마다 나를 묶어두는 옆집 집착 누나 — 버블챗에서 보기 (새 창)">버블챗에서 보기</a>
+        </span>
+        <span class="adult-note">성인 인증을 마친 로그인 회원만 열람할 수 있어요.</span>
+      </div>
+
+      <div class="card adult">
+        <span class="top">
+          <img class="thumb" src="../thumb-luna-midnight.webp" width="88" height="88" alt="자정의 계약서 — 퇴근 후에만 다정한 팀장 커버" loading="lazy" decoding="async">
+          <span class="txt">
+            <span class="tag">R-19 · 성인 인증 필요</span>
+            <span class="name" role="heading" aria-level="3">자정의 계약서 — 퇴근 후에만 다정한 팀장</span>
+            <span class="desc">자정이 지나면 팀장 강서윤이 계약서를 내민다 — 낮에는 차가운 상사, 밤에는 위험한 연인</span>
+          </span>
+        </span>
+        <span class="ctas">
+          <a class="cta" href="https://lunatalk.chat/character/detail/76913" target="_blank" rel="noopener noreferrer" aria-label="자정의 계약서 — 퇴근 후에만 다정한 팀장 — 루나톡에서 보기 (새 창)">루나톡에서 보기</a>
+          <a class="cta alt" href="https://bubblechat.ai/chat/characters/70411" target="_blank" rel="noopener noreferrer" aria-label="자정의 계약서 — 퇴근 후에만 다정한 팀장 — 버블챗에서 보기 (새 창)">버블챗에서 보기</a>
+        </span>
+        <span class="adult-note">성인 인증을 마친 로그인 회원만 열람할 수 있어요.</span>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p class="copy">© 리차스튜디오</p>
+  </footer>
+</main>
+</body>
+</html>
