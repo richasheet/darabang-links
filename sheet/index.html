@@ -1,1 +1,361 @@
-placeholder
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F4F0E7">
+<title>리차시트 · 실용 자료 모음</title>
+<meta name="description" content="사장님·셀러를 위한 엑셀 시트와 실용 자료를 한곳에 모았어요. 리차시트, 크몽 엑셀 템플릿, 검로드, 블로그.">
+<link rel="canonical" href="https://richasheet.github.io/darabang-links/sheet/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="리차시트">
+<meta property="og:title" content="리차시트 · 실용 자료 모음">
+<meta property="og:description" content="사장님·셀러를 위한 엑셀 시트와 실용 자료를 한곳에 모았어요.">
+<meta property="og:url" content="https://richasheet.github.io/darabang-links/sheet/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E4D3A'/%3E%3Cpath d='M18 14h20l10 10v26a2 2 0 0 1-2 2H18a2 2 0 0 1-2-2V16a2 2 0 0 1 2-2z' fill='%23fff'/%3E%3Cpath d='M38 14v10h10' fill='%23CFE0D5'/%3E%3Cpath d='M24 34h16M24 41h16M24 48h10' stroke='%231E4D3A' stroke-width='2.8' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#F4F0E7;
+    --card:#FFFFFF;
+    --ink:#1B2420;
+    --muted:#5E6B63;
+    --faint:#8C978F;
+    --pine:#1E4D3A;
+    --pine-d:#153A2B;
+    --line:#E3DCCB;
+    --hair:#D9D1BF;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic","Segoe UI",Roboto,sans-serif;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  .wrap{
+    max-width:480px;
+    margin:0 auto;
+    padding:32px 18px calc(28px + env(safe-area-inset-bottom));
+  }
+
+  /* ── hero ── */
+  .hero{padding:2px 2px 0}
+  .kicker{
+    margin:0;font-size:11px;font-weight:700;
+    letter-spacing:.2em;line-height:1.4;color:var(--pine);
+  }
+  .hero h1{
+    margin:8px 0 0;
+    font-size:29px;font-weight:800;line-height:1.18;letter-spacing:-.03em;color:var(--ink);
+    word-break:keep-all;
+  }
+  .lead{
+    margin:11px 0 0;
+    font-size:14.5px;line-height:1.6;letter-spacing:-.01em;color:var(--muted);
+    word-break:keep-all;
+  }
+
+  /* ── sections ── */
+  .sec{margin:0}
+  .sec:first-of-type{margin-top:26px}
+  .sec + .sec{
+    margin-top:26px;padding-top:22px;
+    border-top:1px solid var(--line);
+  }
+  .sec-head{display:flex;align-items:baseline;gap:9px;margin:0 0 12px;padding:0 2px}
+  .sec-no{
+    font-size:11.5px;font-weight:700;letter-spacing:.1em;color:var(--faint);
+    font-variant-numeric:tabular-nums;
+  }
+  .sec-title{
+    margin:0;font-size:16px;font-weight:800;line-height:1.3;letter-spacing:-.02em;color:var(--ink);
+  }
+  .sec-sub{
+    margin:-6px 2px 12px;
+    font-size:12px;line-height:1.5;letter-spacing:-.01em;color:var(--faint);
+    word-break:keep-all;
+  }
+
+  /* ── primary card (리차시트) ── */
+  .lead-card{
+    display:block;text-decoration:none;
+    background:var(--card);
+    border:1px solid rgba(30,77,58,.16);
+    border-radius:20px;
+    padding:18px 16px 16px;
+    box-shadow:0 1px 2px rgba(21,58,43,.05),0 16px 30px -20px rgba(21,58,43,.34);
+    transition:transform .14s ease,box-shadow .14s ease;
+    -webkit-tap-highlight-color:rgba(30,77,58,.10);
+  }
+  .lead-card:active{transform:scale(.988)}
+  .lead-card:focus-visible{outline:3px solid #2E8B66;outline-offset:2px}
+  .ltag{
+    display:block;margin:0 0 7px;
+    font-size:11.5px;font-weight:700;letter-spacing:.06em;color:var(--pine);
+  }
+  .lname{
+    display:block;margin:0 0 6px;
+    font-size:19px;font-weight:800;line-height:1.3;letter-spacing:-.025em;
+    word-break:keep-all;
+  }
+  .ldesc{
+    display:block;margin:0;
+    font-size:13.5px;line-height:1.55;letter-spacing:-.01em;color:var(--muted);
+    word-break:keep-all;
+  }
+  .cta{
+    margin-top:15px;
+    min-height:50px;
+    border-radius:14px;
+    background:var(--pine);color:#fff;
+    display:flex;align-items:center;justify-content:center;gap:6px;
+    font-size:15.5px;font-weight:700;letter-spacing:-.01em;
+    transition:background .14s ease;
+  }
+  .cta svg{width:17px;height:17px;flex:none}
+  .lead-card:hover .cta,.lead-card:active .cta{background:var(--pine-d)}
+  .lead-card:hover,.lead-card:active{box-shadow:0 1px 2px rgba(21,58,43,.06),0 18px 32px -20px rgba(21,58,43,.40)}
+
+  /* ── list cards ── */
+  .list{display:flex;flex-direction:column;gap:10px}
+  .item{
+    display:flex;gap:12px;
+    text-decoration:none;
+    background:var(--card);
+    border:1px solid rgba(27,36,32,.09);
+    border-radius:16px;
+    padding:14px 14px 13px;
+    box-shadow:0 1px 2px rgba(27,36,32,.04);
+    transition:border-color .14s ease,transform .14s ease;
+    -webkit-tap-highlight-color:rgba(30,77,58,.10);
+  }
+  .item:active{transform:scale(.988)}
+  .item:focus-visible{outline:3px solid #2E8B66;outline-offset:2px}
+  .item:hover,.item:active{border-color:var(--hair)}
+  .idx{
+    flex:none;width:20px;padding-top:3px;
+    font-size:11.5px;font-weight:700;letter-spacing:.04em;color:var(--faint);
+    font-variant-numeric:tabular-nums;
+  }
+  .body{display:block;min-width:0;flex:1}
+  .t{
+    display:block;
+    font-size:15px;font-weight:700;line-height:1.4;letter-spacing:-.02em;
+    word-break:keep-all;
+  }
+  .d{
+    display:block;margin:4px 0 0;
+    font-size:12.5px;line-height:1.5;letter-spacing:-.01em;color:var(--muted);
+    word-break:keep-all;
+  }
+  .row{
+    display:flex;align-items:center;gap:8px;margin-top:9px;
+  }
+  .price{
+    font-size:13.5px;font-weight:800;letter-spacing:-.01em;color:var(--ink);
+    font-variant-numeric:tabular-nums;
+  }
+  .pill{
+    display:inline-block;padding:2px 7px;border-radius:999px;
+    background:#EAF2ED;color:var(--pine);
+    font-size:11px;font-weight:700;line-height:1.4;letter-spacing:-.01em;
+  }
+  .go{
+    margin-left:auto;
+    display:inline-flex;align-items:center;gap:3px;
+    font-size:12.5px;font-weight:700;letter-spacing:-.01em;color:var(--pine);
+    white-space:nowrap;
+  }
+  .go svg{width:14px;height:14px;flex:none}
+  .more{
+    display:flex;align-items:center;justify-content:center;gap:5px;
+    margin-top:10px;min-height:46px;
+    border:1px solid var(--hair);border-radius:13px;
+    font-size:13px;font-weight:700;letter-spacing:-.01em;color:var(--pine);
+    text-decoration:none;
+    -webkit-tap-highlight-color:rgba(30,77,58,.10);
+  }
+  .more:active{background:#EFEBE0}
+  .more:focus-visible{outline:3px solid #2E8B66;outline-offset:2px}
+  .more svg{width:14px;height:14px;flex:none}
+
+  /* ── simple card (검로드) ── */
+  .simple{
+    display:block;text-decoration:none;
+    background:var(--card);
+    border:1px solid rgba(27,36,32,.09);
+    border-radius:16px;
+    padding:15px 14px 14px;
+    box-shadow:0 1px 2px rgba(27,36,32,.04);
+    transition:border-color .14s ease,transform .14s ease;
+    -webkit-tap-highlight-color:rgba(30,77,58,.10);
+  }
+  .simple:active{transform:scale(.988)}
+  .simple:focus-visible{outline:3px solid #2E8B66;outline-offset:2px}
+  .simple:hover,.simple:active{border-color:var(--hair)}
+  .simple .row{margin-top:10px}
+  .simple .cta{
+    margin-top:12px;min-height:46px;border-radius:13px;
+    background:var(--card);color:var(--pine);
+    border:1px solid rgba(30,77,58,.42);
+    font-size:14px;
+  }
+  .simple:hover .cta,.simple:active .cta{background:#F1F4EF}
+
+  /* ── text link rows (블로그) ── */
+  .links{
+    background:var(--card);
+    border:1px solid rgba(27,36,32,.09);
+    border-radius:16px;
+    overflow:hidden;
+  }
+  .link-row{
+    display:flex;align-items:center;gap:10px;
+    min-height:54px;padding:12px 14px;
+    text-decoration:none;
+    -webkit-tap-highlight-color:rgba(30,77,58,.10);
+  }
+  .link-row + .link-row{border-top:1px solid var(--line)}
+  .link-row:focus-visible{outline:3px solid #2E8B66;outline-offset:-3px}
+  .link-row:active{background:#F7F4EC}
+  .link-row .lr-t{font-size:14.5px;font-weight:700;letter-spacing:-.02em;word-break:keep-all}
+  .link-row .lr-d{display:block;margin-top:1px;font-size:12px;color:var(--faint);letter-spacing:-.01em}
+  .link-row svg{width:15px;height:15px;flex:none;margin-left:auto;color:var(--faint)}
+
+  /* ── footer ── */
+  .foot{
+    margin-top:28px;padding-top:14px;
+    border-top:1px solid var(--line);
+    text-align:center;
+  }
+  .copy{margin:0;font-size:11.5px;letter-spacing:.04em;color:#A6AFA8}
+
+  @media (max-width:359px){
+    .hero h1{font-size:26px}
+    .t{font-size:14.5px}
+    .idx{width:18px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .lead-card,.item,.simple,.cta{transition:none}
+    .lead-card:active,.item:active,.simple:active{transform:none}
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <p class="kicker">RICHA SHEET</p>
+    <h1>사장님·셀러를 위한<br>엑셀·실용 자료</h1>
+    <p class="lead">매장·온라인 판매에 바로 쓰는 엑셀 시트와 실용 자료를 한곳에 모았어요.</p>
+  </header>
+
+  <section class="sec" aria-labelledby="sec-littly">
+    <div class="sec-head">
+      <h2 class="sec-title" id="sec-littly">리차시트</h2>
+    </div>
+    <a class="lead-card" href="https://litt.ly/ghcks1996" target="_blank" rel="noopener noreferrer" aria-label="리차시트 · 사장님 엑셀 시트 모음 — 리틀리에서 보기 (새 창)">
+      <span class="ltag">사장님 엑셀 · 대표 자료실</span>
+      <span class="lname">리차시트 · 사장님 엑셀 시트</span>
+      <span class="ldesc">배달앱 적자메뉴 판독, 별점 1점 리뷰 답글 등 사장님 혼자 쓰는 실전 엑셀 자료를 모아둔 곳이에요.</span>
+      <span class="cta">리차시트 보러 가기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </a>
+  </section>
+
+  <section class="sec" aria-labelledby="sec-kmong">
+    <div class="sec-head">
+      <h2 class="sec-title" id="sec-kmong">크몽 · 엑셀 템플릿</h2>
+    </div>
+    <p class="sec-sub">모두 판매 중인 상품이에요. 결제와 다운로드는 크몽에서 이뤄져요.</p>
+
+    <div class="list">
+      <a class="item" href="https://kmong.com/gig/919126" target="_blank" rel="noopener noreferrer" aria-label="연말정산 카드공제 카드실적 고정비 연차 엑셀 시트 — 크몽에서 보기 (새 창)">
+        <span class="body">
+          <span class="t">연말정산 카드공제 카드실적 고정비 연차 엑셀 시트</span>
+          <span class="d">연말정산 카드공제·카드실적·고정비·연차를 한 파일에 정리하는 시트</span>
+          <span class="row"><span class="price">10,000원</span><span class="go">크몽에서 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        </span>
+      </a>
+
+      <a class="item" href="https://kmong.com/gig/987732" target="_blank" rel="noopener noreferrer" aria-label="스마트스토어 쿠팡 광고 ROAS 손익분기 판독기 엑셀 — 크몽에서 보기 (새 창)">
+        <span class="body">
+          <span class="t">스마트스토어 쿠팡 광고 ROAS 손익분기 판독기 엑셀</span>
+          <span class="d">광고 ROAS와 손익분기점을 숫자로 판독하는 셀러용 시트</span>
+          <span class="row"><span class="price">19,000원</span><span class="go">크몽에서 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        </span>
+      </a>
+
+      <a class="item" href="https://kmong.com/gig/991730" target="_blank" rel="noopener noreferrer" aria-label="인테리어 3곳 견적 비교 시트 엑셀 집수리 리모델링 — 크몽에서 보기 (새 창)">
+        <span class="body">
+          <span class="t">인테리어 3곳 견적 비교 시트 엑셀 집수리 리모델링</span>
+          <span class="d">업체 3곳의 견적을 항목별로 나란히 비교하는 시트</span>
+          <span class="row"><span class="price">24,000원</span><span class="go">크몽에서 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        </span>
+      </a>
+
+      <a class="item" href="https://kmong.com/gig/1005557" target="_blank" rel="noopener noreferrer" aria-label="골프 캐디 캐디피 장부 엑셀 2027 원천징수 2.2 — 크몽에서 보기 (새 창)">
+        <span class="body">
+          <span class="t">골프 캐디 캐디피 장부 엑셀 2027 원천징수 2.2</span>
+          <span class="d">2027년 캐디피 수입과 원천징수 2.2%를 정리하는 장부</span>
+          <span class="row"><span class="price">15,000원</span><span class="go">크몽에서 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        </span>
+      </a>
+
+      <a class="item" href="https://kmong.com/gig/971919" target="_blank" rel="noopener noreferrer" aria-label="미용실 엑셀 네일샵 매출 정산 노쇼 예약 시트 — 크몽에서 보기 (새 창)">
+        <span class="body">
+          <span class="t">미용실 엑셀 네일샵 매출 정산 노쇼 예약 시트</span>
+          <span class="d">매출 정산과 노쇼·예약을 한 번에 관리하는 시트</span>
+          <span class="row"><span class="price">5,000원</span><span class="pill">오픈 특가</span><span class="go">크몽에서 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        </span>
+      </a>
+
+      <a class="item" href="https://kmong.com/gig/979406" target="_blank" rel="noopener noreferrer" aria-label="행사 MC 사회자 엑셀 수입 원천징수 정산 장부 — 크몽에서 보기 (새 창)">
+        <span class="body">
+          <span class="t">행사 MC 사회자 엑셀 수입 원천징수 정산 장부</span>
+          <span class="d">행사 MC·사회자 수입과 원천징수 정산을 기록하는 장부</span>
+          <span class="row"><span class="price">14,000원</span><span class="go">크몽에서 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        </span>
+      </a>
+    </div>
+
+    <a class="more" href="https://kmong.com/@%EB%A6%AC%EC%B0%A8%EC%8B%9C%ED%8A%B8" target="_blank" rel="noopener noreferrer">크몽에서 전체 상품 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </section>
+
+  <section class="sec" aria-labelledby="sec-gumroad">
+    <div class="sec-head">
+      <h2 class="sec-title" id="sec-gumroad">검로드 · Gumroad</h2>
+    </div>
+    <a class="simple" href="https://4622128285302.gumroad.com/" target="_blank" rel="noopener noreferrer" aria-label="RichaSheet on Gumroad — 검로드 스토어 보기 (새 창)">
+      <span class="ltag">GLOBAL STORE · USD</span>
+      <span class="t" style="font-size:16px">RichaSheet · Gumroad 스토어</span>
+      <span class="d">엑셀 시트와 계산 툴을 해외 구매자용 영문·USD 결제로도 판매해요.</span>
+      <span class="cta">검로드에서 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </a>
+  </section>
+
+  <section class="sec" aria-labelledby="sec-blog">
+    <div class="sec-head">
+      <h2 class="sec-title" id="sec-blog">블로그</h2>
+    </div>
+    <div class="links">
+      <a class="link-row" href="https://blog.naver.com/ghcks1996" target="_blank" rel="noopener noreferrer" aria-label="호차니의 사소한 발견들 — 네이버 블로그 (새 창)">
+        <span><span class="lr-t">호차니의 사소한 발견들</span><span class="lr-d">네이버 블로그</span></span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a class="link-row" href="https://chanstip.tistory.com/" target="_blank" rel="noopener noreferrer" aria-label="찬스의 소소한 메모장 — 티스토리 블로그 (새 창)">
+        <span><span class="lr-t">찬스의 소소한 메모장</span><span class="lr-d">티스토리 블로그</span></span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p class="copy">© 리차시트</p>
+  </footer>
+</main>
+</body>
+</html>
