@@ -123,6 +123,8 @@
 
   /* ── list cards ── */
   .list{display:flex;flex-direction:column;gap:10px}
+  .list.pick .item{border-color:rgba(30,77,58,.18)}
+  .list.pick .item.free{border-color:rgba(30,77,58,.46);box-shadow:0 1px 2px rgba(27,36,32,.04),0 10px 22px -18px rgba(21,58,43,.55)}
   .item{
     display:flex;gap:12px;
     text-decoration:none;
@@ -253,6 +255,47 @@
     <h1>사장님·셀러를 위한<br>엑셀·실용 자료</h1>
     <p class="lead">매장·온라인 판매에 바로 쓰는 엑셀 시트와 실용 자료를 한곳에 모았어요.</p>
   </header>
+
+  <section class="sec" aria-labelledby="sec-pick">
+    <div class="sec-head">
+      <h2 class="sec-title" id="sec-pick">먼저 볼 핵심 4</h2>
+    </div>
+    <p class="sec-sub">무료 1종 + 유료 3종. 결제와 다운로드는 Gumroad에서 이뤄져요.</p>
+
+    <div class="list pick">
+      <a class="item free" href="https://4622128285302.gumroad.com/l/1099-tax-tracker-lite" target="_blank" rel="noopener noreferrer" aria-label="Free 1099 Tax Tracker — Lite Edition (2026 &amp; 2027) — 검로드에서 보기 (새 창)">
+        <span class="body">
+          <span class="t">Free 1099 Tax Tracker — Lite Edition</span>
+          <span class="d">최대 10건 입금 기록으로 고객별 1099-NEC 기준(2026 $2,000 · 2027 $2,100)과 분기별 연방세 납부액을 계산해요. 15.3% SE tax·QBI·2026/2027 세율표 내장.</span>
+          <span class="row"><span class="price">$0</span><span class="pill">무료</span><span class="go">검로드에서 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        </span>
+      </a>
+
+      <a class="item" href="https://4622128285302.gumroad.com/l/1099-tax-tracker" target="_blank" rel="noopener noreferrer" aria-label="2027 Freelancer &amp; Side-Hustle 1099 Tax Deduction Tracker v2.1 — 검로드에서 보기 (새 창)">
+        <span class="body">
+          <span class="t">2027 Freelancer &amp; Side-Hustle 1099 Tax Deduction Tracker</span>
+          <span class="d">1099 입금·Schedule C 경비·업무 마일리지를 한 통합 문서에. 2027 연방세 추정·세이프하버 체크·분기 납부액 4회를 자동 계산하고, v2.1에서 SEP-IRA 20% 한도 초과 경고와 QBI 연동이 추가됐어요.</span>
+          <span class="row"><span class="price">$12.99</span><span class="pill">v2.1</span><span class="go">검로드에서 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        </span>
+      </a>
+
+      <a class="item" href="https://4622128285302.gumroad.com/l/proofkit-calculator" target="_blank" rel="noopener noreferrer" aria-label="ProofKit Calculator — ROI, Pricing &amp; Quote Calculators for Framer — 검로드에서 보기 (새 창)">
+        <span class="body">
+          <span class="t">ProofKit Calculator — ROI, Pricing &amp; Quote Calculators for Framer</span>
+          <span class="d">Framer 코드 컴포넌트 하나에 ROI·Pricing·Quote 계산기 3종. USD↔KRW·VAT 10%·프리셋·다크/라이트·Property Controls·의존성 0.</span>
+          <span class="row"><span class="price">$19</span><span class="go">검로드에서 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        </span>
+      </a>
+
+      <a class="item" href="https://4622128285302.gumroad.com/l/saas-lead-pipeline-tracker" target="_blank" rel="noopener noreferrer" aria-label="2027 SaaS &amp; Solo Agency Lead Pipeline Tracker — 검로드에서 보기 (새 창)">
+        <span class="body">
+          <span class="t">2027 SaaS &amp; Solo Agency Lead Pipeline Tracker</span>
+          <span class="d">리드를 한 번 기록하면 가중 예측·자동 정렬 팔로업 큐·리테이너 이탈 위험·12개월 목표 대비 요약이 스스로 계산돼요. Excel·Google Sheets, 매크로 없음.</span>
+          <span class="row"><span class="price">$12.99</span><span class="go">검로드에서 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        </span>
+      </a>
+    </div>
+  </section>
 
   <section class="sec" aria-labelledby="sec-littly">
     <div class="sec-head">
